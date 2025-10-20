@@ -1,0 +1,12 @@
+database:
+  host: db  
+  port: 5432
+  user: user
+  password: password
+  database: db_name
+
+logging:
+  level: INFO
+
+API:
+  key: key

@@ -7,7 +7,7 @@ from sqlalchemy.ext.asyncio import (
 )
 from sqlalchemy.sql import text
 
-from app.repository.base import Base
+from app.repository.declarative_base import Base
 
 
 class Database:
